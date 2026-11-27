@@ -1,26 +1,38 @@
-Hi, I’m Gowtham V 👋
+# Hi, I'm Gowtham 👋
 
-📊 Data Analyst | Power BI | SQL | Quality Analytics
+Quality Data Analyst with 3+ years of experience in manufacturing quality analytics, KPI reporting, and dashboard development at Delta Electronics.
 
-I am a data professional with 3+ years of experience at Delta Electronics, specialising in KPI reporting, dashboard development and manufacturing quality analytics.
+I specialize in Power BI, SQL, Power Query, DAX, and Advanced Excel, with experience in RMA analysis, customer complaints, supplier quality, and operational performance reporting.
 
-🛠️ Skills
+My GitHub portfolio showcases my work in SQL data analysis, synthetic data generation, and Power BI dashboard development.
 
-* Power BI, DAX and Power Query
-* SQL and Advanced Excel
-* Data cleaning and visualisation
-* KPI, RMA and quality analytics
-* Basic Python and Generative AI
+## Featured Projects
 
-### 🚀 Projects
+### SQL Projects
 
-* **Power BI KPI Dashboard:** Analysed multi-plant quality and revenue performance.
-* **SQL Analysis:** Analysed 56,046 sales records using joins, CTEs and window functions.
+- Developed a SQL script to generate 18 synthetic manufacturing records.
+- Inserted the generated records into a single database table.
+- Demonstrated SQL data insertion and synthetic data generation techniques.
+- Used synthetic data for demonstration purposes; the records do not represent actual production or customer data.
 
-### 🏆 Certifications
+### Power BI Projects
 
-* Microsoft Certified: Power BI Data Analyst Associate (PL-300)
-* Lean Six Sigma Green Belt
+- Developed an interactive Power BI dashboard to analyze e-commerce sales performance.
+- Created visualizations to monitor sales trends, product performance, and business KPIs.
+- Used Power Query and DAX to transform data and develop analytical measures.
 
-📧 **Email:** [gowthamvaithi28@gmail.com](mailto:gowthamvaithi28@gmail.com)
-💼 **LinkedIn:** (https://www.linkedin.com/in/gowtham-v-611a84213/)
+## Technical Skills
+
+- **Business Intelligence:** Power BI, Power Query, DAX
+- **Database:** SQL, Data Analysis, Data Transformation
+- **Reporting:** Advanced Excel, KPI Reporting, Dashboard Development
+- **Quality Analytics:** RMA Analysis, Supplier Quality, Customer Complaints, Operational Performance
+
+## Professional Experience
+
+**Quality Data Analyst | Delta Electronics India**
+
+- Developed Power BI dashboards for manufacturing quality and operational performance reporting.
+- Automated recurring reports and improved reporting efficiency using Power Query and DAX.
+- Analyzed RMA, customer complaints, and supplier quality performance.
+- Supported cross-functional teams with data-driven insights and KPI reporting.
